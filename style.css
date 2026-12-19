@@ -1,0 +1,211 @@
+
+/* Hamsika's Dark Purple Portfolio */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b0912;
+    color: #f5f0ff;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Navigation */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #100c1b;
+    border-bottom: 1px solid #33204f;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+}
+
+.logo span,
+h1 span,
+h2 span {
+    color: #b56cff;
+}
+
+.nav-links a {
+    color: #eee5ff;
+    text-decoration: none;
+    margin-left: 16px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #c084fc;
+}
+
+/* Home */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: radial-gradient(circle, #281342, #0b0912 70%);
+}
+
+.welcome {
+    color: #c084fc;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    color: #d9b8ff;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #c7bfd5;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #7928ca, #b56cff);
+    color: white;
+    padding: 12px 25px;
+    margin: 10px 5px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 20px #9b4dca;
+}
+
+/* Sections */
+
+.section {
+    padding: 75px 10%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 34px;
+    margin-bottom: 30px;
+}
+
+/* Cards */
+
+.card {
+    background: #171122;
+    border: 1px solid #57337b;
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 800px;
+    margin: 20px auto;
+    box-shadow: 0 5px 20px #00000050;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #b56cff;
+    transform: translateY(-5px);
+}
+
+.card p {
+    color: #c9bfd8;
+    margin: 12px 0;
+}
+
+.card h3 {
+    color: #c084fc;
+    margin-bottom: 15px;
+}
+
+/* Skills */
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.skill {
+    background: #211532;
+    color: #d8b4fe;
+    border: 1px solid #914bd1;
+    padding: 15px 25px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background: #7928ca;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Footer */
+
+footer {
+    background: #100c1b;
+    border-top: 1px solid #33204f;
+    text-align: center;
+    padding: 25px;
+    color: #aaa0b9;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .nav-links a {
+        margin: 0;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+}
